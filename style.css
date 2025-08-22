@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+    color: #c20000;
+}
+
+table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #c20000;
+    padding: 12px;
+    text-align: center;
+    color: #c20000;
+}
+
+th {
+    background-color: #c20000;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: white;
+}
+
+
+
+caption {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #c20000;
+}
+.highlight {
+    background-color: #c20000;
+    font-weight: bold;
+    color: white;
+}
+ td {
+      cursor: pointer;
+      padding: 10px;
+      border: 1px solid #ccc;
+    }
+.info-modal {
+  display: block;
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -30%);
+  background-color: #fff;
+  border: 2px solid #c20000;
+  padding: 20px;
+  z-index: 1000;
+  box-shadow: 0 0 10px rgba(233, 4, 4, 0.3);
+}
+
+.modal-content {
+  font-family: sans-serif;
+  color: #c20000;
+}
+
+.modal-content h3 {
+  margin-top: 0;
+  color: #c20000;
+}
+
+.modal-content button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: #c20000;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+textarea {
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px;
+  font-size: 14px;
+  resize: vertical;
+  border-radius: 4px;
+  border: 1px solid #c20000;
+}
+
+#saveAssignment {
+  margin-top: 6px;
+  padding: 6px 12px;
+  background-color:white;
+  color: #c20000;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
